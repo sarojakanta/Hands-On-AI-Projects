@@ -21,3 +21,9 @@ Unauthorized use, copying, modification, or distribution is prohibited.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTIES OF ANY KIND, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
 ===
+## License
+
+**Copyright © 2026 Sarojakanta Pattanayak. All Rights Reserved.**
+
+This project is proprietary software. Unauthorized copying, modification, distribution, reproduction, or commercial use is prohibited without prior written permission from the copyright owner.
+
