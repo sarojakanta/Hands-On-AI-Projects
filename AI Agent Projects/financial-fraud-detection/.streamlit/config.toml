@@ -1,0 +1,26 @@
+# Dashboard look and behaviour (read by `streamlit run` from the project root).
+
+[theme]
+base = "light"
+primaryColor = "#1F5FAD"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1B2430"
+borderColor = "#E1E6EE"
+showWidgetBorder = true
+baseRadius = "small"
+font = "sans-serif"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+
+[theme.sidebar]
+backgroundColor = "#1E3A5F"
+secondaryBackgroundColor = "#284A75"
+textColor = "#E4EAF3"
+borderColor = "#3A5C88"
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false

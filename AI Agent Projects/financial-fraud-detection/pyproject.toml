@@ -1,0 +1,23 @@
+[project]
+name = "financial-fraud-detection"
+version = "0.1.0"
+description = "AI-powered multi-agent financial fraud detection and investigation platform (POC)"
+requires-python = ">=3.12"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+asyncio_default_fixture_loop_scope = "function"
+markers = [
+    "integration: tests that exercise several layers together (API + DB)",
+    "live: calls a real local LLM; skipped unless RUN_LIVE_LLM=1",
+]
+filterwarnings = [
+    "error::DeprecationWarning:app.*",
+    "error::DeprecationWarning:services.*",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"

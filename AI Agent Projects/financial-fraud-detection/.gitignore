@@ -1,0 +1,47 @@
+# ---------------------------------------------------------------- secrets
+# Local settings hold the JWT key and provider API keys. Only the template is shared.
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------- Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ---------------------------------------------------------------- tests and tools
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+pip_install.log
+
+# ---------------------------------------------------------------- editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------- runtime data
+# Regenerate with: python -m app.cli init-db / seed / train-model / seed-knowledge
+data/*.db
+data/*.db-*
+data/synthetic/
+data/chroma/
+data/uploads/
+data/models/
+data/backups/
+data/logs/
+# data/sample_knowledge/ is tracked on purpose: seed-knowledge loads those 8 policy documents.
+
+# ---------------------------------------------------------------- logs and outputs
+*.log
+bench*.json

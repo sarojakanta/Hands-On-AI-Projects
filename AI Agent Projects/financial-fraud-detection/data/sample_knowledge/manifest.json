@@ -1,0 +1,11 @@
+[
+  {"file": "fraud_alert_triage_procedure.md", "title": "Fraud Alert Triage Procedure", "category": "FRAUD_PROCEDURE"},
+  {"file": "account_takeover_procedure.md", "title": "Account Takeover Response Procedure", "category": "ACCOUNT_TAKEOVER"},
+  {"file": "card_fraud_investigation.md", "title": "Card Fraud Investigation Guide", "category": "CARD_FRAUD"},
+  {"file": "aml_kyc_guidelines.md", "title": "AML and KYC Internal Guidelines", "category": "AML_KYC"},
+  {"file": "compliance_escalation.md", "title": "Compliance Escalation and Record Keeping", "category": "COMPLIANCE"},
+  {"file": "customer_contact_policy.md", "title": "Customer Contact and Account Restriction Policy", "category": "BANKING_POLICY"},
+  {"file": "money_mule_playbook.md", "title": "Money Mule Network Playbook", "category": "PLAYBOOK"},
+  {"file": "case_2026_017_mule_ring.md", "title": "Historical Case 2026-017: Shared-Device Mule Ring", "category": "HISTORICAL_CASE",
+   "allowed_roles": ["ADMIN", "FRAUD_ANALYST"]}
+]
