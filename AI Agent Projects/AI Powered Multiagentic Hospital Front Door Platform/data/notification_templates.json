@@ -1,0 +1,150 @@
+{
+  "_readme": "Patient message templates. Edit the texts, keep the {{placeholders}}, then restart the app. Unknown or missing placeholders stop the app at startup with a clear error. Never add medical details: messages go by ordinary SMS and e-mail.",
+  "events": {
+    "otp": {
+      "sms": "{{hospital_name}}: your verification code is {{otp_code}}. Valid for {{otp_minutes}} min. Never share it."
+    },
+    "confirmation": {
+      "sms": "{{hospital_name}}: Dear {{patient_name}}, your appointment {{appointment_reference}} with {{doctor_name}} ({{department_name}}) is confirmed for {{appointment_date}} at {{appointment_time}}, Room {{room}}. To cancel or reschedule, use the enquiry portal or call {{hospital_phone}}.",
+      "email_subject": "Appointment confirmed: {{appointment_reference}}",
+      "email_body": [
+        "Dear {{patient_name}},",
+        "",
+        "Your appointment at {{hospital_name}} is confirmed.",
+        "",
+        "Reference: {{appointment_reference}}",
+        "Doctor: {{doctor_name}}",
+        "Department: {{department_name}}",
+        "Date: {{appointment_date}}",
+        "Time: {{appointment_time}}",
+        "Room: {{room}}",
+        "Address: {{hospital_address}}",
+        "",
+        "Please arrive 15 minutes early and bring a photo ID.",
+        "To cancel or reschedule, use the patient enquiry portal or call {{hospital_phone}}. Changes within 24 hours of the visit need staff approval.",
+        "",
+        "Regards,",
+        "{{hospital_name}}"
+      ]
+    },
+    "cancellation": {
+      "sms": "{{hospital_name}}: appointment {{appointment_reference}} with {{doctor_name}} on {{appointment_date}} at {{appointment_time}} has been cancelled. To book again, use the enquiry portal or call {{hospital_phone}}.",
+      "email_subject": "Appointment cancelled: {{appointment_reference}}",
+      "email_body": [
+        "Dear {{patient_name}},",
+        "",
+        "Your appointment at {{hospital_name}} has been cancelled.",
+        "",
+        "Reference: {{appointment_reference}}",
+        "Doctor: {{doctor_name}}",
+        "Department: {{department_name}}",
+        "Date: {{appointment_date}}",
+        "Time: {{appointment_time}}",
+        "",
+        "If you did not ask for this, or would like to book again, use the patient enquiry portal or call {{hospital_phone}}.",
+        "",
+        "Regards,",
+        "{{hospital_name}}"
+      ]
+    },
+    "reschedule": {
+      "sms": "{{hospital_name}}: your appointment with {{doctor_name}} has moved from {{old_date}} {{old_time}} to {{appointment_date}} at {{appointment_time}}, Room {{room}}. New ref {{appointment_reference}}.",
+      "email_subject": "Appointment rescheduled: {{appointment_reference}}",
+      "email_body": [
+        "Dear {{patient_name}},",
+        "",
+        "Your appointment at {{hospital_name}} has been rescheduled.",
+        "",
+        "Previous time: {{old_date}} at {{old_time}}",
+        "New time: {{appointment_date}} at {{appointment_time}}",
+        "New reference: {{appointment_reference}}",
+        "Doctor: {{doctor_name}}",
+        "Department: {{department_name}}",
+        "Room: {{room}}",
+        "Address: {{hospital_address}}",
+        "",
+        "To make further changes, use the patient enquiry portal or call {{hospital_phone}}.",
+        "",
+        "Regards,",
+        "{{hospital_name}}"
+      ]
+    },
+    "reminder": {
+      "sms": "{{hospital_name}} reminder: {{doctor_name}} ({{department_name}}) on {{appointment_date}} at {{appointment_time}}, Room {{room}}. Ref {{appointment_reference}}.",
+      "email_subject": "Appointment reminder: {{appointment_reference}}",
+      "email_body": [
+        "Dear {{patient_name}},",
+        "",
+        "This is a reminder of your appointment with {{doctor_name}} ({{department_name}}) on {{appointment_date}} at {{appointment_time}}, Room {{room}}.",
+        "Reference: {{appointment_reference}}",
+        "Address: {{hospital_address}}",
+        "",
+        "To cancel or reschedule, use the patient enquiry portal or call {{hospital_phone}}.",
+        "",
+        "Regards,",
+        "{{hospital_name}}"
+      ]
+    },
+    "reminder_24h": {
+      "sms": "{{hospital_name}} reminder: {{doctor_name}} ({{department_name}}) tomorrow, {{appointment_date}} at {{appointment_time}}, Room {{room}}. Ref {{appointment_reference}}.",
+      "email_subject": "Reminder: your appointment tomorrow",
+      "email_body": [
+        "Dear {{patient_name}},",
+        "",
+        "This is a reminder of your appointment tomorrow.",
+        "",
+        "Doctor: {{doctor_name}} ({{department_name}})",
+        "Date: {{appointment_date}}",
+        "Time: {{appointment_time}}",
+        "Room: {{room}}",
+        "Reference: {{appointment_reference}}",
+        "Address: {{hospital_address}}",
+        "",
+        "To cancel or reschedule, use the patient enquiry portal or call {{hospital_phone}}. Changes within 24 hours of the visit need staff approval.",
+        "",
+        "Regards,",
+        "{{hospital_name}}"
+      ]
+    },
+    "reminder_2h": {
+      "sms": "{{hospital_name}}: your appointment with {{doctor_name}} is today at {{appointment_time}}, Room {{room}}. Please arrive 15 minutes early.",
+      "email_subject": "Reminder: your appointment today at {{appointment_time}}",
+      "email_body": [
+        "Dear {{patient_name}},",
+        "",
+        "Your appointment with {{doctor_name}} ({{department_name}}) is today at {{appointment_time}}, Room {{room}}.",
+        "Reference: {{appointment_reference}}",
+        "Address: {{hospital_address}}",
+        "",
+        "Please arrive 15 minutes early and bring a photo ID.",
+        "",
+        "Regards,",
+        "{{hospital_name}}"
+      ]
+    },
+    "general": {
+      "sms": "{{hospital_name}}: {{message}}",
+      "email_subject": "{{subject}}",
+      "email_body": [
+        "Dear {{patient_name}},",
+        "",
+        "{{message}}",
+        "",
+        "Regards,",
+        "{{hospital_name}}",
+        "{{hospital_phone}}"
+      ]
+    },
+    "test": {
+      "sms": "{{hospital_name}}: this is a test message from the notification service. No action is needed.",
+      "email_subject": "Test message from {{hospital_name}}",
+      "email_body": [
+        "This is a test e-mail from the {{hospital_name}} notification service.",
+        "If you received it, e-mail delivery is working. No action is needed.",
+        "",
+        "{{hospital_name}}",
+        "{{hospital_address}}"
+      ]
+    }
+  }
+}

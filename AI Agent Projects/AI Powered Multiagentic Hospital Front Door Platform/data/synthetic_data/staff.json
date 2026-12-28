@@ -1,0 +1,6 @@
+﻿[
+  {"email": "asha.verma@greenfield-hospital.example", "full_name": "Asha Verma", "role": "admin"},
+  {"email": "dev.malhotra@greenfield-hospital.example", "full_name": "Dev Malhotra", "role": "approver"},
+  {"email": "nisha.rao@greenfield-hospital.example", "full_name": "Nisha Rao", "role": "support"},
+  {"email": "imran.sheikh@greenfield-hospital.example", "full_name": "Imran Sheikh", "role": "insurance_desk"}
+]

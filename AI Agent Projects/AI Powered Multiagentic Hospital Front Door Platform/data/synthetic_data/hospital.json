@@ -1,0 +1,17 @@
+﻿{
+  "name": "Greenfield City Hospital",
+  "tagline": "Synthetic demonstration hospital - not a real facility",
+  "address": "12 Lakeview Road, Greenfield City, Demo State 500000",
+  "main_phone": "+91-80-5550-0000",
+  "emergency_phone": "+91-80-5550-0100",
+  "email": "frontdesk@greenfield-hospital.example",
+  "hours": {
+    "OPD (outpatient)": "Monday-Saturday 08:00-20:00, Sunday 09:00-13:00",
+    "Emergency": "24 hours, every day",
+    "Pharmacy": "Every day 07:00-22:00",
+    "General ward visiting": "Every day 16:00-18:00",
+    "ICU visiting": "Every day 11:00-11:30 and 17:00-17:30"
+  },
+  "parking": "Visitor parking is available at Gate 2 on Lakeview Road.",
+  "landmark": "Opposite Greenfield Central Park, next to the Lakeview metro station."
+}

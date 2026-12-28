@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Greenfield City Hospital logo">
+  <defs>
+    <linearGradient id="gf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22C55E"/>
+      <stop offset="1" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+  <!-- shield -->
+  <path d="M48 6 L84 18 V46 C84 68 68 84 48 90 C28 84 12 68 12 46 V18 Z" fill="url(#gf)"/>
+  <path d="M48 12 L78 22 V46 C78 64 65 78 48 84 C31 78 18 64 18 46 V22 Z" fill="none" stroke="#FFFFFF"
+        stroke-opacity=".35" stroke-width="2"/>
+  <!-- medical cross -->
+  <path d="M41 26 H55 V39 H68 V53 H55 V66 H41 V53 H28 V39 H41 Z" fill="#FFFFFF"/>
+  <!-- leaf -->
+  <path d="M48 46 C52 38 60 36 64 37 C63 42 58 49 48 50 Z" fill="#16A34A"/>
+</svg>

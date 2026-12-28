@@ -1,0 +1,21 @@
+# Shared by both Streamlit apps (they are started from the project folder).
+# The URL base path is set per app on the command line: /enquiry and /staff.
+
+[theme]
+base = "light"
+primaryColor = "#0E7C86"
+backgroundColor = "#F4F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F172A"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = false
+
+[server]
+maxUploadSize = 10
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false

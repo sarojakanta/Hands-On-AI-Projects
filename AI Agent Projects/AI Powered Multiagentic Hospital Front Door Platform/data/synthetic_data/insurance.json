@@ -1,0 +1,19 @@
+﻿{
+  "providers": [
+    {"code": "ASH", "name": "Aarogya Shield Insurance", "cashless_supported": true, "helpline": "1800-000-0101"},
+    {"code": "BLF", "name": "BlueLeaf Health Cover", "cashless_supported": true, "helpline": "1800-000-0202"},
+    {"code": "SUN", "name": "Sunrise Mutual", "cashless_supported": false, "helpline": "1800-000-0303"},
+    {"code": "CPT", "name": "CarePlus TPA", "cashless_supported": true, "helpline": "1800-000-0404"}
+  ],
+  "common_documents": [
+    {"name": "Government photo ID", "description": "Original Aadhaar, passport, driving licence or voter ID of the patient.", "mandatory": true},
+    {"name": "Insurance card or e-card", "description": "Physical card or digital e-card showing the member ID.", "mandatory": true},
+    {"name": "Doctor's admission or procedure advice", "description": "Needed only when a planned procedure is to be billed cashless.", "mandatory": false}
+  ],
+  "provider_documents": {
+    "ASH": [{"name": "Pre-authorization form", "description": "Signed form for cashless treatment.", "mandatory": true}],
+    "BLF": [{"name": "Referral letter", "description": "Referral from the primary care physician for specialist visits.", "mandatory": true}],
+    "SUN": [{"name": "Claim form", "description": "Reimbursement claim form to be filed after discharge.", "mandatory": true}],
+    "CPT": [{"name": "TPA authorization letter", "description": "Authorization letter issued by CarePlus TPA.", "mandatory": true}]
+  }
+}
